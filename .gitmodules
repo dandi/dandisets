@@ -6445,3 +6445,4 @@
 	path = 002104
 	url = git@github.com:dandisets/002104.git
 	datalad-id = b3df0251-b221-4786-8ce3-e6754240bf7c
+	github-access-status = private
