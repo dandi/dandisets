@@ -6500,35 +6500,44 @@
 	path = 002176
 	url = git@github.com:dandisets/002176.git
 	datalad-id = 69ff6285-65f6-47e8-b6a8-1b8c00392eb9
+	github-access-status = private
 [submodule "002177"]
 	path = 002177
 	url = git@github.com:dandisets/002177.git
 	datalad-id = b540f058-d7ea-477e-b149-e99d5d03be16
+	github-access-status = private
 [submodule "002178"]
 	path = 002178
 	url = git@github.com:dandisets/002178.git
 	datalad-id = c2f7be93-1c47-408c-ad0b-e2b1e34b2fca
+	github-access-status = private
 [submodule "002179"]
 	path = 002179
 	url = https://github.com/dandisets/002179.git
 	datalad-id = dbed27fe-5089-40fc-9cec-5f6eb45ceab6
+	github-access-status = public
 [submodule "002180"]
 	path = 002180
 	url = https://github.com/dandisets/002180.git
 	datalad-id = c490ef4c-1960-46c1-a0fb-86035fbcf97b
+	github-access-status = public
 [submodule "002181"]
 	path = 002181
 	url = https://github.com/dandisets/002181.git
 	datalad-id = f389896e-7617-41a7-afd7-c1feb96c0534
+	github-access-status = public
 [submodule "002182"]
 	path = 002182
 	url = https://github.com/dandisets/002182.git
 	datalad-id = 6bf36b54-373c-45e1-9368-74dd8d53dd20
+	github-access-status = public
 [submodule "002183"]
 	path = 002183
 	url = git@github.com:dandisets/002183.git
 	datalad-id = 48a9de9b-182d-4b6d-9123-365345a9b7ea
+	github-access-status = private
 [submodule "002184"]
 	path = 002184
 	url = https://github.com/dandisets/002184.git
 	datalad-id = b991b28d-bef5-4d13-99c3-bbe2d32aeef5
+	github-access-status = public
