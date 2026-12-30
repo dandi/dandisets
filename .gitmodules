@@ -6541,3 +6541,7 @@
 	url = https://github.com/dandisets/002184.git
 	datalad-id = b991b28d-bef5-4d13-99c3-bbe2d32aeef5
 	github-access-status = public
+[submodule "002185"]
+	path = 002185
+	url = https://github.com/dandisets/002185.git
+	datalad-id = b88a21c4-349a-42f3-916c-8951316fc368
